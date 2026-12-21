@@ -16,7 +16,7 @@ python3 validate.py
 
 ## Built Tree and Trace
 
-# Built Max-Heap (after buildRoomHeap)
+### Built Max-Heap (after buildRoomHeap)
 Starting from the input counts [2, 5, 3, 9, 7, 6, 4], bottom-up siftDown runs at indices 2, 1, and 0:
 - siftDown(2): swaps 3 with 6 → [2, 5, 6, 9, 7, 3, 4]
 - siftDown(1): swaps 5 with 9 → [2, 9, 6, 5, 7, 3, 4]
@@ -30,7 +30,7 @@ The resulting max-heap tree:
  [3] 5 (31|Library) [4] 2 (24|CompLab) [5] 3 (17|Tutoring) [6] 4 (40|Advising)
  ```
 
-# First Dispatch (takeBusiest) Trace
+### First Dispatch (takeBusiest) Trace
 Immediately after removing 9 and promoting the last record (4):
 [4, 7, 6, 5, 2, 3]
 
